@@ -4,16 +4,6 @@
   box-sizing:border-box;
 }
 
-body{
-  height:100vh;
-  display:flex;
-  justify-content:center;
-  align-items:center;
-  background:
-  radial-gradient(circle, #200000, #000000);
-  font-family:Verdana, sans-serif;
-  overflow:hidden;
-}
 
 .game-container{
   text-align:center;
@@ -95,3 +85,21 @@ button:hover{
   0 0 10px red,
   0 0 20px darkred;
 }
+body {
+    margin: 0;
+    min-height: 100vh;
+
+    background: linear-gradient(
+        120deg,
+        #71ff95,
+        #fff563,
+        #b56cff,
+        #ff6060
+    );
+
+    background-size: 400% 400;
+
+    animation: backgroundMove 10s ease infinite;
+
+    color: white;
+    font-family: Arial, sans-serif;
